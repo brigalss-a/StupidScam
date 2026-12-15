@@ -1,0 +1,2 @@
+# StupidScam
+Stop scammer
